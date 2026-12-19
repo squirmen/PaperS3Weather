@@ -1,0 +1,27 @@
+{
+  "title": "PaperS3Weather: weather dashboard for the M5Paper S3",
+  "upload_type": "software",
+  "description": "<p>A weather station for the M5Paper S3 e-ink display: current conditions, an 8-hour forecast and power management for long battery life, built with the M5Unified library and the Open-Meteo API (no API key needed). Distributed through M5Burner.</p><p>Weather data: <a href=\"https://open-meteo.com\">Open-Meteo</a> (CC BY 4.0).</p>",
+  "creators": [
+    {
+      "name": "Welch, Timothy F.",
+      "orcid": "0000-0002-9789-0630"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "M5Paper S3",
+    "e-ink",
+    "ESP32",
+    "weather dashboard",
+    "Open-Meteo"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/squirmen/PaperS3Weather",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "language": "eng"
+}

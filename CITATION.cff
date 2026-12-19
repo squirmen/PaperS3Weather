@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PaperS3Weather: weather dashboard for the M5Paper S3"
+type: software
+authors:
+  - family-names: Welch
+    given-names: Timothy F.
+    orcid: "https://orcid.org/0000-0002-9789-0630"
+version: "1.13"
+date-released: "2026-12-20"
+repository-code: "https://github.com/squirmen/PaperS3Weather"
+license: MIT
+abstract: >-
+  A weather station for the M5Paper S3 e-ink display: current conditions, an 8-hour forecast and power management for long battery life, built with the M5Unified library and the Open-Meteo API (no API key needed). Distributed through M5Burner.
+keywords:
+  - M5Paper S3
+  - e-ink
+  - ESP32
+  - weather dashboard
+  - Open-Meteo
